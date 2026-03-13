@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Campo Minado/1.0.0": {
+        "runtime": {
+          "Campo Minado.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Campo Minado/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
